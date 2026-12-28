@@ -1,17 +1,17 @@
-# 个人公众号制作 Skill
+# 公众号写作助手 | WeChat Article Skill
 
 这套 Skill 把个人公众号的选题、资料核验、写稿、排版预览、封面构思和人工交付整理成一个可分步使用的流程。适合已经有选题、需要查资料的稿件，也适合只想检查现有稿件或预览排版的场景。
 
 ## 安装
 
-在本目录执行下面的命令，将 Skill 文件夹放进 Codex 的用户级 Skill 目录。也可以复制整个 `personal-wechat-workflow/` 到所用客户端支持的 Skill 目录。
+先通过本页的 Code → Download ZIP 下载并解压仓库，或用 Git 克隆。然后在终端进入仓库目录，执行下面的命令，将 Skill 文件夹放进 Codex 的用户级 Skill 目录。也可以复制整个 `personal-wechat-workflow/` 到所用客户端支持的 Skill 目录。
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
 cp -R ./personal-wechat-workflow "$HOME/.agents/skills/"
 ```
 
-下次使用时，可在 Codex 中点选该 Skill，或输入 `$personal-wechat-workflow`。此候选版是文档式 Skill，使用这些指引无需额外的运行库或账号。
+下次使用时，可在 Codex 中点选该 Skill，或输入 `$personal-wechat-workflow`。这是文档式 Skill，使用这些指引无需额外的运行库或账号。
 
 ## 用法
 
